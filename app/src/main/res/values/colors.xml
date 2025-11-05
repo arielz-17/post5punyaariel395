@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="screen_bg">#FDF7FF</color>
+    <color name="fab_bg">#E8DEF8</color>
+    <color name="fab_icon">#1D192B</color>
+
+    <color name="avatar_1_ariel">#673AB7</color>
+    <color name="avatar_2_uadreceh">#ABA55F</color>
+    <color name="avatar_3_zijant">#0D626F</color>
+    <color name="avatar_4_athallah">#007166</color>
+    <color name="avatar_5_fadli">#A23917</color>
+    <color name="avatar_6_dena">#B14725</color>
+    <color name="avatar_7_rifqi">#735F23</color>
+    <color name="avatar_8_primus">#95423E</color>
+</resources>
